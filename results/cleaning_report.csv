@@ -1,0 +1,10 @@
+Check,Finding,Rows affected,Action
+Date whitespace normalization,0 date strings normalized,0,No changes required
+Invalid dates,0 invalid dates,0,No removal required
+Duplicate dates,0 duplicate dates,0,No removal required
+Missing bank prices,0 missing bank price values,0,No imputation required
+Missing Nifty prices,6 missing Nifty observations,6,Excluded from common-date dataset
+Zero or negative prices,0 occurrences,0,No removal required
+Infinite values,0 occurrences,0,No replacement required
+Large daily returns,Potentially unusual movements identified,0,Retained; no automatic outlier deletion
+Price adjustment,Yahoo Finance auto_adjust=True,0,No manual adjustment required
